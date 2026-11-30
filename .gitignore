@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+out/
+*.h5
+*.parquet
+*.dat
